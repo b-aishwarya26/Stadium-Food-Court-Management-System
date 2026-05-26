@@ -1,0 +1,6 @@
+Chips,50,0
+Juice,2,0
+Customer: Spoorthi, Seat: 15, Food: Chocolate, Price: 10, Quantity: 15, Total: 150
+Customer Name: Aishu, Seat No: 26, Food: KitKat, Price: 5, Quantity: 8, Total Bill: 40
+Customer Name: Varsha, Seat No: 4, Food: Burger, Price: 120, Quantity: 10, Total Bill: 1200
+Customer Name: Aishu, Seat No: 14, Food: fries, Price: 50, Quantity: 4, Total Bill: 200

@@ -1,0 +1,10 @@
+Burger,120,10
+Pizza,250,10
+Coke,50,30
+Juice,40,15
+Chips,20,25
+Corn,20,15
+Chocolates,10,50
+Chocolate,10,5
+KitKat,5,2
+fries,50,11
